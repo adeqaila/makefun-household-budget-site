@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BudgetScope — Household Budget for the Marlowe Family</title>
+<meta name="description" content="BudgetScope: a household budget dashboard for the Marlowe family of Maplewood. Income, spending, goals, bills and plans — told through charts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="logo">Budget<span>Scope</span></div>
+    <div class="tagline">The Marlowe family budget · Maplewood · November 2026 · data as of 18 Nov 2026</div>
+  </div>
+  <nav class="nav" id="main-nav" aria-label="Main navigation"></nav>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer>
+  BudgetScope is a household budget planner for the fictional Marlowe family (Alex &amp; Sam, Mia 9, Leo 6) of Maplewood.
+  All figures are in USD and stored only in this browser (localStorage). No accounts, no tracking, no network requests.
+</footer>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views-dashboard.js"></script>
+<script src="views-budget.js"></script>
+<script src="views-transactions.js"></script>
+<script src="views-goals.js"></script>
+<script src="views-bills.js"></script>
+<script src="views-reports.js"></script>
+<script src="views-tools.js"></script>
+<script src="router.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
